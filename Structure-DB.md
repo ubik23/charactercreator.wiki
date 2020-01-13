@@ -15,10 +15,12 @@ Contient un champ owner
 Pour les items, je ne sais pas ce qui serait le mieux encore. On veut probablement pas un champ pour chaque position possible (oeil, jambes, etc.) parce que ça serait hardcodé et chiant à changer. _On en jasera_.
 
 ```
-<millette> y'aura une table perso: "owner, persoId, bodyPart, bodyPartValue"
-<millette> et des lignes: user1, perso1, eyes, blue
-<millette> et des lignes: user1, perso1, legs, shaved
+<millette> y'aura une table perso: "owner, persoId, bodyPart, bodyPartValue, date"
+<millette> et des lignes: user1, perso1, eyes, blue, 2020/01/01T10:10:10
+<millette> et des lignes: user1, perso1, legs, shaved, 2020/01/01T10:10:20
 ```
+
+**UPDATE:** Le champ `date` permettrait par exemple de recréer un personnage à partir du début de sa conception, ou encore de faire undo/redo plus facilement.
 
 ### Rien d'autre actuellement, non?
 
