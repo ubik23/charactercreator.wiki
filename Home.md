@@ -1,5 +1,3 @@
-Welcome to the charactercreator wiki!
-
 ## Howto
 
 - [Syncing branches and forks](./Syncing-Merging)
