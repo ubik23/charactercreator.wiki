@@ -1,5 +1,7 @@
 # Character Creator Backend
 
+**Mostly deprecated stuff**
+
 * DB repose sur Postgres >= 9.6 (pour les droits/rôles)
 * Postgres est offert de façon _managée_ par DO (scalable)
 * Ou on peut l'installer nous-même (sur une distro récente)
