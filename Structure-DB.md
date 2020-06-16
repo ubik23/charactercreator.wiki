@@ -1,5 +1,7 @@
 # Structure DB
 
+**Mostly deprecated stuff**
+
 _postgres_
 
 ## Les tables
